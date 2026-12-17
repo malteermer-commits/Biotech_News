@@ -1,55 +1,29 @@
 [
   {
     "source": {
-      "id": "breitbart-news",
-      "name": "Breitbart News"
-    },
-    "author": "Paul Bois",
-    "title": "Eagles Chief Medical Officer Takes Personal Leave During Hurts Investigation",
-    "description": "Dr. Arsh Dhanota, chief medical officer for the Philadelphia Eagles, has taken a personal leave during the NFL's investigation.\nThe post Eagles Chief Medical Officer Takes Personal Leave During Hurts Investigation appeared first on Breitbart.",
-    "url": "https://www.breitbart.com/sports/2026/12/15/eagles-chief-medical-officer-takes-personal-leave-during-hurts-investigation/",
-    "urlToImage": "https://media.breitbart.com/media/2026/12/Andy-Lewis_Icon-Sportswire-via-Getty-Images-6-640x335.jpg",
-    "publishedAt": "2026-12-15T16:21:58Z",
-    "content": "Dr. Arsh Dhanota, chief medical officer and head team physician for the Philadelphia Eagles, has taken a personal leave during the NFL’s investigation into the handling of quarterback Jalen Hurts’ bl… [+1737 chars]"
-  },
-  {
-    "source": {
       "id": null,
-      "name": "ComicBook.com"
+      "name": "Nakedcapitalism.com"
     },
-    "author": "Marcus Helminiak",
-    "title": "The Justice League’s Strongest Hero Just Got Replaced by Someone With Even More Potential",
-    "description": "Image Courtesy of DC Comics\n\nThe Justice League is packed full of some of the most powerful heroes to ever grace fiction. Superman is the epitome of strength, the Flash can race across the world before a fly could flap its wings, and Green Lantern can create …",
-    "url": "https://comicbook.com/comics/feature/the-justice-leagues-strongest-hero-just-got-replaced-by-someone-with-even-more-potential/",
-    "urlToImage": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Firestorm-screaming-in-explosion.webp",
-    "publishedAt": "2026-12-15T16:20:00Z",
-    "content": "The Justice League is packed full of some of the most powerful heroes to ever grace fiction. Superman is the epitome of strength, the Flash can race across the world before a fly could flap its wings… [+4621 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Lse.ac.uk"
-    },
-    "author": "Andrew Crump, Heather Browning, Alexandra Schnell, Charlotte Burn, Jonathan Birch",
-    "title": "Decapod crustaceans",
-    "description": "Crump, A. ORCID logo , Browning, H. ORCID logo , Schnell, A., Burn, C. & Birch, J. ORCID logo (2026). Decapod crustaceans. In Read, E. & Birch, J. (Eds.), Invertebrate Sentience:The Evidence and Its Implications (pp. 19 - 53). Routledge. https://doi.org/10.43…",
-    "url": "https://researchonline.lse.ac.uk/id/eprint/142598/",
+    "author": "KLG",
+    "title": "The Business of Scientific Publishing and the Continuing Crapification of Science",
+    "description": "Coffee Break last Friday included Part the Second on the desire of the current Director of the National Institutes of Health, Jay Bhattacharya MD-PhD (economics), to require research funded by NIH to be uploaded to a preprint server before the work has been r…",
+    "url": "https://www.nakedcapitalism.com/2026/12/the-business-of-scientific-publishing-and-the-continuing-crapification-of-science.html",
     "urlToImage": null,
-    "publishedAt": "2026-12-15T16:14:02Z",
-    "content": "The decapod crustaceans are a large and diverse order, containing over 15,000 species. De Grave et al.s (2009) taxonomy divides decapods into the Dendrobrachiata and Pleocyemata suborders, with the P… [+471 chars]"
+    "publishedAt": "2026-12-16T11:54:02Z",
+    "content": "Coffee Break last Friday included Part the Second on the desire of the current Director of the National Institutes of Health, Jay Bhattacharya MD-PhD (economics), to require research funded by NIH to… [+20324 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Boredpanda.com"
+      "name": "Modernhealthinfo.com"
     },
-    "author": "Tarik Velić",
-    "title": "This Moon Bear Was Rescued From A Bile Farm And Lived To The Remarkable Age Of 37",
-    "description": "Rescued from an illegal bear bile farm in China in 1995, Tatzi went on to enjoy three decades of freedom, spending his days swimming, foraging, and soaking up the sunshine. Despite his difficult beginnings, he lived to the extraordinary age of 37 and was beli…",
-    "url": "https://www.boredpanda.com/worlds-oldest-moon-bear-rescue-story-tatzi-animals-asia/",
-    "urlToImage": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/worlds-oldest-moon-bear-rescue-story-tatzi-animals-asia-coverimage.jpg",
-    "publishedAt": "2026-12-15T16:13:19Z",
-    "content": "When Jill Robinson first encountered a moon bear named Tatzi on a bear bile farm in China in 1993, she could hardly have imagined what the next three decades would have in store for him. Tatzi would … [+4378 chars]"
+    "author": "Rosalba Mancuso",
+    "title": "Can a COVID Protein Kill Neurons? | Modern Health Info",
+    "description": "Can a COVID Protein Kill Neurons? | Modern Health Infomodernhealthinfo.com",
+    "url": "https://modernhealthinfo.com/can-a-covid-protein-kill-neurons/",
+    "urlToImage": "https://modernhealthinfo.com/wp-content/uploads/2026/12/neuronal-connections.jpeg",
+    "publishedAt": "2026-12-16T11:52:32Z",
+    "content": "Coronavirus left a dramatic neurological sequela known as Long COVID. After recovery, life was no longer the same for many. Covid survivors experienced mental fog and cognitive decline, but research … [+4180 chars]"
   },
   {
     "source": {
@@ -57,206 +31,219 @@
       "name": "Pypi.org"
     },
     "author": null,
-    "title": "CrystOD 0.5.1",
-    "description": "The offline symmetry lab for crystals and molecules: crystal-orbital and SALC irreps, space-group irrep products, isotropy subgroups, phonon irreps, symmetry-adapted modulations, molecular point groups and MO diagrams -- from a POSCAR or an XYZ file.",
-    "url": "https://pypi.org/project/crystod/0.5.1/",
+    "title": "pyadmd 3.6.4",
+    "description": "Adaptive Molecular Dynamics with Excited Normal Modes (aMDeNM) on OpenMM.",
+    "url": "https://pypi.org/project/pyadmd/3.6.4/",
     "urlToImage": null,
-    "publishedAt": "2026-12-15T16:11:35Z",
+    "publishedAt": "2026-12-16T11:52:04Z",
     "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lse.ac.uk"
+      "name": "Science Daily"
     },
     "author": null,
-    "title": "Invertebrate sentience: the evidence and its implications",
-    "description": "Read, E. & Birch, J. (Eds.) (2026). Invertebrate sentience: the evidence and its implications. Routledge. https://doi.org/10.4324/9781032619835",
-    "url": "https://researchonline.lse.ac.uk/id/eprint/142596/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-15T16:05:01Z",
-    "content": "As far back as Jeremy Bentham, philosophers have proposed sentience, especially pain, as the line that determines which animals deserve moral consideration. In recent decades, such thinking has led t… [+1262 chars]"
+    "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
+    "description": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination delivered trillions of dollars in benefits by sa…",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/covid-19-vaccine-stacks-of-cash-money.webp",
+    "publishedAt": "2026-12-16T11:50:03Z",
+    "content": "For every dollar invested in developing and distributing COVID-19 vaccines, the world gained an estimated $59.70 to $809 in economic value during the first year of vaccination, according to research … [+6525 chars]"
   },
   {
     "source": {
-      "id": "wired",
-      "name": "Wired"
+      "id": "the-times-of-india",
+      "name": "The Times of India"
     },
-    "author": "Emily Mullin",
-    "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
-    "description": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
-    "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
-    "urlToImage": "https://media.wired.com/photos/6b208fc2f60c7c4b261cadd3/16:9/w_800,h_450,c_limit/Science_Exclusive-ScienceCorp-ezgif.com-video-to-gif-converter.gif",
-    "publishedAt": "2026-12-15T16:00:00Z",
-    "content": "Brain-computer interface company Science Corp. wants to improve on current options. The Alameda, California–based startup is developing an unusual technique that combines living, engineered brain cel… [+5402 chars]"
-  },
-  {
-    "source": {
-      "id": "next-big-future",
-      "name": "Next Big Future"
-    },
-    "author": "Brian Wang",
-    "title": "EU Voted to Approve FSD",
-    "description": "EU and China approvals will push FSD supervised sales on new cars to 500,000 per quarter and then FSD 15.X quality will push old HW4 owners to adopt 500K per quarter over about 2 years to full adoption. Adding 1 million in Europe and 4 million in USA and Chin…",
-    "url": "https://www.nextbigfuture.com/2026/12/eu-voted-to-approve-fsd.html",
-    "urlToImage": null,
-    "publishedAt": "2026-12-15T15:55:45Z",
-    "content": "Brian Wang is a Futurist Thought Leader and a popular Science blogger with 1 million readers per month. His blog Nextbigfuture.com is ranked #1 Science News Blog. It covers many disruptive technology… [+593 chars]"
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print",
+    "title": "Winter detox: 6 Reasons to drink clove tea daily to reduce the impact of rising pollution",
+    "description": "During polluted winter days, a warm cup of clove tea may feel soothing, but it cannot replace medical care. Cloves contain eugenol and other compounds with antioxidant activity in laboratory studies; human evidence remains limited. Animal research hints at an…",
+    "url": "https://timesofindia.indiatimes.com/etimes/wellness/winter-detox-6-reasons-to-drink-clove-tea-daily-to-reduce-the-impact-of-rising-pollution/articleshow/136788777.cms",
+    "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136788971/136788971.jpg",
+    "publishedAt": "2026-12-16T11:32:16Z",
+    "content": "The winter season has begun, and it is that time of the year when there is a drop in air quality and smog. Well, cold air holds moisture and pollutants close to the ground, turning everyday walks, co… [+4785 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "New York Post"
+      "name": "NBCSports.com"
     },
-    "author": "Ben Cost",
-    "title": "Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killing claw’ unearthed",
-    "description": "These short arms really \"stumped\" scientists.",
-    "url": "https://nypost.com/2026/12/15/science/vividavenatrix-pandonyx-a-t-rex-armed-predator-with-killing-claw-could-change-our-understanding-of-evolution/",
-    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152235745.jpg?quality=75&strip=all&w=1200",
-    "publishedAt": "2026-12-15T15:53:59Z",
-    "content": "It was a small arms dealer.\r\nAfter analyzing a well-preserved killing claw fossil, scientists have named a brand new prehistoric predator with T. Rex-like short arms and the discovery could shine new… [+3991 chars]"
+    "author": "Nick Zaccardi",
+    "title": "Caeleb Dressel's return to swimming began with boomers, led to him carrying a Hot Wheels car",
+    "description": "Caeleb Dressel, in his fourth Olympic cycle, is leaning on a quote from his senior year of high school.",
+    "url": "https://www.nbcsports.com/olympics/news/caeleb-dressel-swimmer",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/a768875e3327c34b237d351bc8f10cd0159477173eea7be8fc80eabae8d5f6f9/lightyear_networkapi/resizefill_w900_h600%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Ff3934651eef4dcb9df38ee8d4c9ab130.jpg",
+    "publishedAt": "2026-12-16T11:27:50Z",
+    "content": "Caeleb Dressel's latest swimming chapter began with the boomers.\r\nIt took a few months after his third Olympics in Paris which, he said, wasn't his best week of racing for Dressel to feel the itch to… [+8488 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Www.gov.uk"
-    },
-    "author": "Medicines and Healthcare products Regulatory Agency",
-    "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
-    "description": "Atybry is an inhaled medicine used to treat pulmonary hypertension associated with interstitial lung disease, helping patients improve their ability to exercise.",
-    "url": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
-    "urlToImage": "https://assets.publishing.service.gov.uk/media/6b2010076f54d533e8f0c94a/s960_Image__3_.jpg",
-    "publishedAt": "2026-12-15T15:50:48Z",
-    "content": "The Medicines and Healthcare products Regulatory Agency (MHRA) has today (15 December 2026) approved the medicine treprostinil (Atybry 0.6mg/ml nebuliser solution) to treat pulmonary hypertension ass… [+2488 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "New York Post"
-    },
-    "author": "Victoria McDonnell",
-    "title": "SkinMedica continues to raise the bar with evidence-based skincare",
-    "description": "Rather than chasing every new ingredient that makes a splash on social media, SkinMedica focuses on scientifically supported formulations designed to address real skin concerns. From fine lines and wrinkles to uneven tone, texture and loss of elasticity, its …",
-    "url": "https://nypost.com/2026/12/15/shopping/skinmedica-raises-the-bar-with-science-backed-skincare/",
-    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/skinmedica-feature.png?w=1200",
-    "publishedAt": "2026-12-15T15:35:28Z",
-    "content": "New York Post may be compensated and/or receive an affiliate commission if you click or buy through our links. Featured pricing is subject to change.\r\nWhen it comes to skincare, SkinMedica isnt inter… [+2593 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Common Dreams"
-    },
-    "author": "Riad Z. Abdelkarim",
-    "title": "Amid Disease and Winter, Gaza’s Hospitals Are Days From Going Dark",
-    "description": "At Nasser Hospital in southern Gaza, physicians delivered a baby by emergency cesarean section on December 12 after an Israeli airstrike killed the child's parents. The newborn was alive but critically injured; his chance of survival depended on the very medi…",
-    "url": "https://www.commondreams.org/opinion/gaza-hospitals-disease-winter",
-    "urlToImage": "https://www.commondreams.org/media-library/gaza-hospital-infants.jpg?id=68934478&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
-    "publishedAt": "2026-12-15T15:31:44Z",
-    "content": "At Nasser Hospital in southern Gaza, physicians delivered a baby by emergency cesarean section on December 12 after an Israeli airstrike killed the child's parents. The newborn was alive but critical… [+7465 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Medical Daily"
-    },
-    "author": "Hansel Meyer",
-    "title": "Dr. Ankur Bindal on Why Sleep Medicine and Psychiatry Belong in the Same Conversation",
-    "description": "Sleep and mental health influence each other, with conditions such as insomnia, sleep apnea, depression and anxiety often requiring coordinated evaluation and treatment, according to Ankur Bindal.",
-    "url": "https://www.medicaldaily.com/sleep-mental-health-integrated-care-ankur-bindal-482405",
-    "urlToImage": "https://d.medicaldaily.com/en/full/489829/sleep-medicine.jpg?w=1600&h=900&q=88&f=455db55c531f27d99ecb6bd05cc7d032",
-    "publishedAt": "2026-12-15T15:28:19Z",
-    "content": "Ask someone dealing with depression how they've been sleeping, and you'll seldom hear \"fine.\" Ask someone with chronic insomnia about their mood, and they'll often describe irritability, worry, or fe… [+6382 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "TODAY"
-    },
-    "author": "Joseph Lamour",
-    "title": "Should You Wash Chicken? The Black Food Scientist Teaches Food Science in 60 Seconds",
-    "description": "Brittany Towers Lewis, a Chicago-based food scientist who goes by the  Black Food Scientist on social media, wants little girls to enter STEM.",
-    "url": "https://www.today.com/food/people/black-food-scientist-tiktok-rcna614496",
-    "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/black-food-scientist-jl-70c5da.jpg",
-    "publishedAt": "2026-12-15T15:18:59Z",
-    "content": "Should you be washing your chicken? And why can’t babies eat honey? These are the kinds of questions Brittany Towers Lewis, a 36-year-old, Chicago-based culinary scientist who goes by the Black Food … [+3458 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Rlsbb.cc"
-    },
-    "author": "Master",
-    "title": "The Scientist - Winter 2026",
-    "description": "The Scientist is a print and digital publication that covers a wide range of topics central to the study of cell and molecular biology, genetics, and other life-science fields. Through innovative print articles, online stories, and multimedia features, the ma…",
-    "url": "https://post.rlsbb.cc/the-scientist-winter-2026/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-15T15:09:48Z",
-    "content": "The Scientist is a print and digital publication that covers a wide range of topics central to the study of cell and molecular biology, genetics, and other life-science fields. Through innovative pri… [+608 chars]"
-  },
-  {
-    "source": {
-      "id": "google-news",
-      "name": "Google News"
+      "name": "Substack.com"
     },
     "author": null,
-    "title": "Business, medicine, law & more: Baylor student-athletes become leaders - Baylor University",
-    "description": "Business, medicine, law & more: Baylor student-athletes become leaders  Baylor University",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ05WSmlBSExvRy1CWGgyazVkV0dKR3hMUFF5TWlmaVRwV3JmMHFHc3I0TWhsczVzNUtIRWhPVG5jRkY4UTFCakZfU2pTa0FUWDlka0pUSXp5TzdrcngzMkZsMmhxTkpUeW9yNWFVa2Z5WXNqYlpNOWpXYUF5NWdieWlBOTVvV3djdzNUZDRzTjk1SUxtZnB3Ym5GYlNJLTB5ZTE2Ry1pRnI2eHUtRVdR?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9z89RpVHeMQqNH_rHOkpA3VLNjsvAUvfATBrIlTUs16q_CH-zs34gpob5SzkJVPdl0JxcAnuaHvMkrc0SYjKKdHT4wYZ-mE",
-    "urlToImage": null,
-    "publishedAt": "2026-12-15T15:05:56Z",
-    "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+    "title": "7 Small Daily Habits That Quietly Protect Your Mental Health",
+    "description": "7 Small Daily Habits That Quietly Protect Your Mental Healthsubstack.com",
+    "url": "https://healthline.substack.com/p/7-small-daily-habits-that-quietly",
+    "urlToImage": "https://substackcdn.com/image/fetch/$s_!ccXr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5473ba9a-daa4-4adc-95d2-4accd11d5062_1671x941.png",
+    "publishedAt": "2026-12-16T11:22:38Z",
+    "content": "Mental health is rarely saved by one big moment. It is usually held together by small things you do on days when nothing seems to be happening.\r\nTheres a certain kind of person who waits for a breakt… [+8940 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Studyfinds.com"
+      "name": "CNA"
     },
-    "author": "StudyFinds Analysis",
-    "title": "STUDY: Testosterone Levels Among American Men Rising After Years Of Decline...",
-    "description": "New CDC survey data show U.S. men's average testosterone ticked up, while the share with low levels showed no clear change.",
-    "url": "https://studyfinds.com/testosterone-higher-usa-men/",
-    "urlToImage": "https://studyfinds.com/wp-content/uploads/2025/08/Testosterone-scaled.jpeg",
-    "publishedAt": "2026-12-15T15:00:14Z",
-    "content": "(© Drobot Dean - stock.adobe.com)\r\n<ul><li>Average testosterone among U.S. men was about 33 ng/dL higher in 2021-2023 than in 2011-2016 combined, after adjustments for differences between the groups.… [+7670 chars]"
+    "author": "Koh Wan Ting",
+    "title": "Nearly 9 in 10 women in their 40s could undergo fewer mammograms with personalised screening: Study",
+    "description": "A new study from A*STAR GIS, NUS and Cancer Research Malaysia shows that most women aged 40 to 49 could potentially defer screening or undergo mammograms every two years instead of annually.",
+    "url": "https://www.channelnewsasia.com/singapore/personalised-breast-cancer-screening-fewer-mammograms-6720276",
+    "urlToImage": "https://dam.mediacorp.sg/image/upload/s--eoV_jagh--/c_crop,h_1053,w_1872,x_60,y_1/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/10/20/breast-cancer-singapore.jpg?itok=V0aOoiB0",
+    "publishedAt": "2026-12-16T11:17:57Z",
+    "content": "SINGAPORE: Women in their forties could potentially undergo fewer mammograms under a personalised approach to  breast cancer screening, a Singapore study has found.\r\nThe Agency for Science, Technolog… [+3009 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "MMA Fighting"
+      "name": "Dazed"
     },
-    "author": "Damon Martin",
-    "title": "California approves rule change for knees to the head of a grounded opponent on trial basis",
-    "description": "The California Athletic Commission approved a rules change on Monday for knees to the head of a grounded opponent",
-    "url": "https://www.mmafighting.com/ufc/526516/california-approves-rule-change-for-knees-to-the-head-of-a-grounded-opponent-on-trial-basis",
-    "urlToImage": "https://s.yimg.com/lo/mysterio/api/46e2c9cac4cffc5c18247e8a4117e8857381dad3822abadfb4ef4abc3000ca79/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F076e5ff1a372a8a537a59920764fa285.jpg",
-    "publishedAt": "2026-12-15T15:00:00Z",
-    "content": "The California State Athletic Commission voted on Monday to approve rules changes for knees to the head of a grounded opponent on a trial basis.\r\nThe unanimous vote confirmed to MMA Fighting by Calif… [+1817 chars]"
+    "author": "Isobel Van Dyke",
+    "title": "Ragebait, AI and North West: How PIXY became the UK’s biggest rapper",
+    "description": "The Brazil-born, London-raised rapper blew up this year with her viral track ‘LEGACY’ – here, she sits down with Dazed for her first ever interview",
+    "url": "https://www.dazeddigital.com/music/article/71546/1/ragebait-ai-and-north-west-how-pixy-became-the-uks-biggest-rapper-legacy",
+    "urlToImage": "https://images-prod.dazeddigital.com/1080/0-37-1080-720/azure/dazed-prod/1460/1/1461703.jpg",
+    "publishedAt": "2026-12-16T11:14:00Z",
+    "content": "This story is taken from the winter 2026 issue of Dazed. Order a copy of the magazine here.\r\nThis is PIXYs first ever interview. Its mid-September and were sat in a meeting room in the Dazed office, … [+5756 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Singularity Hub"
+      "name": "Science Daily"
     },
-    "author": "Shelly Fan",
-    "title": "These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice",
-    "description": "Giving CAR T cells staying power in the brain could open new avenues for treating Alzheimer’s and other neurological diseases.\nThe post These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice appeared first on SingularityHub.",
-    "url": "https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/",
-    "urlToImage": "https://singularityhub.com/uploads/2026/12/mouse-brain-image-CAR-T-cells.webp?format=webp&optimize=high&precrop=16%3A9%2Csmart",
-    "publishedAt": "2026-12-15T15:00:00Z",
-    "content": "Calling an organ privileged seems strange. But the brain earns the label.\r\nOur delicate neurons are protected by a tightknit wall of cells called the blood-brain barrier. It diligently lets nutrients… [+6874 chars]"
+    "author": null,
+    "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+    "description": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/bacteria-self-destruct-antibiotic.webp",
+    "publishedAt": "2026-12-16T11:12:40Z",
+    "content": "Researchers at Umeå University have identified an unexpected way for a toxic form of arsenic to enter bacterial cells. The discovery reveals a surprising vulnerability in one of the systems bacteria … [+3392 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Nakedcapitalism.com"
+      "name": "Antaranews.com"
     },
-    "author": "Yves Smith",
-    "title": "Dementia Fears Fuel an $11B Global Market for Unproven Brain Supplements",
-    "description": "As more live to be at risk of dementia, dietary supplements touted as preventative are becoming more popular. But do they work?",
-    "url": "https://www.nakedcapitalism.com/2026/12/dementia-fears-fuel-an-11b-global-market-for-unproven-brain-supplements.html",
-    "urlToImage": "https://www.nakedcapitalism.com/wp-content/uploads/2026/12/00-dementia.webp",
-    "publishedAt": "2026-12-15T14:55:06Z",
-    "content": "Yves here. As a long-standing health and fitness enthusiast, I’ve followed new products and ideas, aka fads, and sometimes experimented with them. Even when they seem to be in aggregate beneficial, s… [+17146 chars]"
+    "author": "Kenzu Arnidhya",
+    "title": "Diversification, added value spur forestry competitiveness: Ministry",
+    "description": "The Forestry Ministry underscored the importance of product diversification and adding value to forestry products in accelerating the competitiveness of ...",
+    "url": "https://en.antaranews.com/news/450293/diversification-added-value-spur-forestry-competitiveness-ministry",
+    "urlToImage": "https://cdn.antaranews.com/cache/1200x800/2026/12/16/IMG_3737.jpeg",
+    "publishedAt": "2026-12-16T11:07:31Z",
+    "content": "Jakarta (ANTARA) - The Forestry Ministry underscored the importance of product diversification and adding value to forestry products in accelerating the competitiveness of Indonesia's forestry econom… [+2631 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "News-Medical.Net"
+    },
+    "author": null,
+    "title": "Christmas Day festivities trigger a steep drop in emergency department visits",
+    "description": "Attendances at emergency departments across England plunge by 25% on Christmas Day, with smaller reductions on the other Yuletide days, finds an analysis of national emergency care data for the winter of 2024-5, published online in Emergency Medicine Journal.",
+    "url": "https://www.news-medical.net/news/20261216/Christmas-Day-festivities-trigger-a-steep-drop-in-emergency-department-visits.aspx",
+    "urlToImage": "https://www.news-medical.net/image-handler/picture/2017/1/AMBULANCE_shutterstock_459995515_3e68759a2ae241e59a5798e360dfed56-620x480.jpg",
+    "publishedAt": "2026-12-16T11:06:54Z",
+    "content": "Attendances at emergency departments across England plunge by 25% on Christmas Day, with smaller reductions on the other Yuletide days, finds an analysis of national emergency care data for the winte… [+5214 chars]"
+  },
+  {
+    "source": {
+      "id": "business-insider",
+      "name": "Business Insider"
+    },
+    "author": "Samantha Grindell Pettyjohn",
+    "title": "Who Warren Buffett named in his will, from his family to Berkshire employees",
+    "description": "Warren Buffett donated the majority of his fortune to charity, but he named some people in his will, like his kids, CNBC journalists, and a neighbor.",
+    "url": "https://www.businessinsider.com/who-warren-buffett-named-in-his-will-2026-12",
+    "urlToImage": "https://i.insider.com/6b21beca633baedd74251765?width=1200&format=jpeg",
+    "publishedAt": "2026-12-16T11:06:01Z",
+    "content": "Warren Buffett speaks onstage during Fortune's Most Powerful Women Summit in October 2015.Paul Morigi/Getty Images for Fortune/Time Inc\r\n<ul><li>Warren Buffett's will was made public on Monday.</li><… [+11406 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Radaibench.org"
+    },
+    "author": "Dr Mark Bekhit",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "description": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "urlToImage": "https://radaibench.org/og-card.png",
+    "publishedAt": "2026-12-16T11:02:32Z",
+    "content": "Its been ten years since Geoffrey Hinton famously told the world we should stop training radiologists, and almost every week someone still messages me or asks in conversation whether AI is about to p… [+9600 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Activistpost.com"
+    },
+    "author": null,
+    "title": "AI Hacking Pandemic & the Benefits of “Cyber War”",
+    "description": "We’re now three parts into the global saga of “cybercrime” and “AI assisted hacking”, and it doesn’t look like it’s going away any time soon. The incidents continue to pile up as, even as the story is developing in two different directions – the alleged dange…",
+    "url": "https://activistpost.com/ai-hacking-pandemic-the-benefits-of-cyber-war/",
+    "urlToImage": "https://activistpost.com/wp-content/uploads/2026/12/cyber-disruptions-ai-enabled-cyberattacks-vulnerability-exploitation-7126-748dc302-original-1024x687.jpg",
+    "publishedAt": "2026-12-16T11:02:00Z",
+    "content": "Were now three parts into the global saga of cybercrime and AI assisted hacking, and it doesnt look like its going away any time soon.\r\nThe incidents continue to pile up as, even as the story is deve… [+5945 chars]"
+  },
+  {
+    "source": {
+      "id": "cbc-news",
+      "name": "CBC News"
+    },
+    "author": "Murray Brewster",
+    "title": "Canada's health-care system unprepared for major war, think-tank warns",
+    "description": "The C.D. Howe Institute is warning that Canada’s overstretched health-care system is ill-prepared to cope with the casualties of a major international conflict. The think-tank is calling for a coordinated national response plan amid concerns that a prolonged …",
+    "url": "https://www.cbc.ca/news/politics/health-care-war-ottawa-mobilization-9.7463258",
+    "urlToImage": "https://i.cbc.ca/ais/265af121-6a20-4783-857b-af8c4884e3ec,1797384304198/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C3000%2C1687%29%3B",
+    "publishedAt": "2026-12-16T11:00:00Z",
+    "content": "One of the country's leading economic think-tanks is warning that Canada's health-care system is not prepared to meet the medical demands of a major international conflict.\r\nThe C.D. Howe Institute d… [+3035 chars]"
+  },
+  {
+    "source": {
+      "id": "the-times-of-india",
+      "name": "The Times of India"
+    },
+    "author": "TOI Education",
+    "title": "PM Scholarship Scheme 2027: Check eligibility, scholarship amount, courses covered, documents required and how to apply online",
+    "description": "The Prime Minister’s Scholarship Scheme 2027 offers financial assistance to the dependent children and widows of eligible ex-servicemen and former Coast Guard personnel pursuing professional education. Eligible boys receive Rs 30,000 annually, while girls get…",
+    "url": "https://timesofindia.indiatimes.com/education/news/pm-scholarship-scheme-2027-check-eligibility-scholarship-amount-courses-covered-documents-required-and-how-to-apply-online/articleshow/136787206.cms",
+    "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136787321/136787321.jpg",
+    "publishedAt": "2026-12-16T10:49:17Z",
+    "content": "The Prime Minister’s Scholarship Scheme (PMSS) provides financial assistance to the dependent children and widows of eligible ex-servicemen and former Coast Guard personnel pursuing higher and profes… [+2114 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "The Punch"
+    },
+    "author": "Olugbenga Ige",
+    "title": "MTU VC urges varsities to turn research into industrial solutions",
+    "description": "Mountain Top University VC Prof. Elijah Ayolabi urges Nigerian universities to turn doctoral research into industrial innovation at its second hooding cere\n\nRead More: https://punchng.com/mtu-vc-urges-varsities-to-turn-research-into-industrial-solutions/",
+    "url": "https://punchng.com/mtu-vc-urges-varsities-to-turn-research-into-industrial-solutions/",
+    "urlToImage": "https://cdn.punchng.com/wp-content/uploads/2026/12/16144613/98c88b89-b1f4-403d-986e-961d99f8f589_1797428773-1200x630.webp",
+    "publishedAt": "2026-12-16T10:47:16Z",
+    "content": "The Vice-Chancellor of Mountain Top University, Ogun State, Prof. Elijah Ayolabi, has urged Nigerian universities to prioritise research that translates into industrial innovations and practical solu… [+4870 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Mondoweiss"
+    },
+    "author": "Tareq S. Hajjaj",
+    "title": "A new mass grave at Al-Shifa Hospital reopens the wounds of Gaza’s missing",
+    "description": "With no access to DNA testing, families in Gaza are left examining human remains in the hope of identifying their loved ones who disappeared during Israel's attacks on Al-Shifa Hospital.",
+    "url": "https://mondoweiss.net/2026/12/a-new-mass-grave-at-al-shifa-hospital-reopens-the-wounds-of-gazas-missing/",
+    "urlToImage": "https://mondoweiss.net/wp-content/uploads/2026/12/231026_Gaza_HD_0014.jpg",
+    "publishedAt": "2026-12-16T10:46:35Z",
+    "content": "You are reading this free article thanks to the support of our donors. Scroll to the bottom or click here and keep us independent by raising our year-end goal of $270,000!\r\nDuring maintenance work at… [+8258 chars]"
   }
 ]
