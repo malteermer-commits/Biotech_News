@@ -1,262 +1,249 @@
 [
   {
     "source": {
-      "id": "usa-today",
-      "name": "USA Today"
+      "id": null,
+      "name": "Medical Daily"
     },
-    "author": "Jacob Camenker, Jack McKessy, Nick Brinkerhoff",
-    "title": "What happened to Jalen Hurts? Latest updates as Eagles team doctor takes leave",
-    "description": "Here's everything you need to know about Jalen Hurts' health.",
-    "url": "https://www.usatoday.com/story/sports/nfl/eagles/2026/12/19/latest-jalen-hurts-updates-eagles-team-doctor-takes-leave/93267628007/",
-    "urlToImage": "https://s.yimg.com/lo/mysterio/api/03639bb262a67ec89cc89bf078c027c9820d6430e351559aede97f20b419f791/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fb355aef980a03869c2b1fc7c0377d1f3.jpg",
-    "publishedAt": "2026-12-19T11:02:35Z",
-    "content": "The Philadelphia Eagles have navigated most of the 2026 NFL season without the services of their top quarterback, Jalen Hurts, and will continue to do so in Week 15 against the Seattle Seahawks.\r\nHur… [+8706 chars]"
+    "author": "Dorothy Brooks",
+    "title": "Most Parents Accept Safe-Storage Counseling for At-Risk Teens, but Suicide Prevention Benefit Remains Unproven",
+    "description": "A systematic review found that most caregivers accepted lethal-means counseling and many improved firearm or medication storage, but no included study tested whether the approach prevents suicide.",
+    "url": "https://www.medicaldaily.com/safe-storage-counseling-risk-teens-suicide-prevention-482614",
+    "urlToImage": "https://d.medicaldaily.com/en/full/490039/most-parents-accept-storage-counseling-suicide-prevention-effects-remain-untested.jpg?w=1600&h=900&q=88&f=94222e10157ee36f2f92fd485360cca7",
+    "publishedAt": "2026-12-20T13:30:43Z",
+    "content": "Most parents of children and teens at risk of suicide are willing to accept counseling on locking up medications and firearms, and many follow through, according to a systematic review published in P… [+6130 chars]"
+  },
+  {
+    "source": {
+      "id": "rte",
+      "name": "RTE"
+    },
+    "author": "Joan O'Sullivan",
+    "title": "Dublin Airport set for busiest day of year",
+    "description": "An estimated 106,000 passengers are expected to travel through Dublin Airport today, in what is set to be the busiest day of the year ahead of Christmas.",
+    "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers/",
+    "urlToImage": "https://www.rte.ie/images/00258cd7-1600.jpg",
+    "publishedAt": "2026-12-20T13:27:17Z",
+    "content": "An estimated 106,000 passengers are expected to travel through Dublin Airport today, in what is set to be the busiest day of the year ahead of Christmas.\r\nIn total, Dublin Airport will welcome almost… [+731 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lifesciencesworld.com"
+      "name": "HuffPost"
     },
-    "author": "Ava Reynolds",
-    "title": "What is the glowing creature in the sea?",
-    "description": "What is the Glowing Creature in the Sea? The glowing creatures in the sea are often examples of bioluminescence, a natural light production caused by chemical reactions within living organisms, and dinoflagellates are the most common culprits behind these spe…",
-    "url": "https://www.lifesciencesworld.com/what-is-the-glowing-creature-in-the-sea/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T09:26:04Z",
-    "content": "The glowing creatures in the sea are often examples of bioluminescence, a natural light production caused by chemical reactions within living organisms, and dinoflagellates are the most common culpri… [+8698 chars]"
-  },
-  {
-    "source": {
-      "id": "next-big-future",
-      "name": "Next Big Future"
-    },
-    "author": "Brian Wang",
-    "title": "ALL SPACEX Investors Must Know These TeraFab Shocking SECRETS",
-    "description": "Everyone keeps counting GPUs, but the real ceiling on Elon Musk’s AI buildout is memory. With memory demand growing ~200% a year and supply growing only ~20%, Nikkei reports that 70% of TeraFab’s planned 1 million wafers per month will be memory—not logic. Br…",
-    "url": "https://www.nextbigfuture.com/2026/12/all-spacex-investors-must-know-these-terafab-shocking-secrets.html",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T09:02:16Z",
-    "content": "Everyone keeps counting GPUs, but the real ceiling on Elon Musk’s AI buildout is memory. With memory demand growing ~200% a year and supply growing only ~20%, Nikkei reports that 70% of TeraFab’s pla… [+1946 chars]"
-  },
-  {
-    "source": {
-      "id": "cbc-news",
-      "name": "CBC News"
-    },
-    "author": "Lauren Pelley",
-    "title": "For the sickest influenza patients, new research raises a grim question: Does Tamiflu do more harm than good?",
-    "description": "A new international study has thrown a curveball into influenza treatment, showing the common antiviral Tamiflu didn’t boost survival for critically ill patients — and may even cause harm.",
-    "url": "https://www.cbc.ca/news/health/tamiflu-international-study-9.7468076",
-    "urlToImage": "https://i.cbc.ca/ais/9a08ac2a-2a05-4771-af70-fe13d822fe32,1797626633015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C995%2C559%29%3B",
-    "publishedAt": "2026-12-19T09:00:00Z",
-    "content": "When Canadian researcher Dr. Srinivas Murthy set out to evaluate the impact of a commonly used antiviral for influenza oseltamivir, better known by the brand name Tamiflu he was hopeful the study wou… [+7230 chars]"
+    "author": "Sarah Sundae",
+    "title": "I Begged The ER To Keep My Son Overnight. They Sent Us Home – And 4 Hours Later, Our Lives Changed Forever.",
+    "description": "“I’ve spent years reliving that day in hopes of discovering what I could have done differently.”",
+    "url": "https://www.huffpost.com/entry/son-flu-emergency-room-brain-damage_n_6af0fafbe4b08067d848d811",
+    "urlToImage": "https://img.huffingtonpost.com/asset/6af4d78d150000f6aa13b685.png?cache=D2SK0VVvN8&ops=1778_1000",
+    "publishedAt": "2026-12-20T13:18:13Z",
+    "content": "Ill never forget the last word my son said.\r\nHe was 2, curled in his grandmas arms in the back of an ambulance, holding a small car.\r\nWhat color is it? the EMT asked, pointing at the toy.\r\nYellow, Ro… [+10107 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lifesciencesworld.com"
+      "name": "Medical Daily"
     },
-    "author": "Ava Reynolds",
-    "title": "Which fish belongs to class?",
-    "description": "Which Fish Belongs to Class? Unveiling the Taxonomy of Aquatic Life The answer to which fish belongs to class lies in understanding biological classification: all fish belong to the superclass Gnathostomata (jawed vertebrates). However, fish are further divid…",
-    "url": "https://www.lifesciencesworld.com/which-fish-belongs-to-class/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T08:56:55Z",
-    "content": "Which Fish Belongs to Class? Unveiling the Taxonomy of Aquatic Life\r\nThe answer to which fish belongs to class lies in understanding biological classification: all fish belong to the superclass Gnath… [+7777 chars]"
+    "author": "Adam Wells",
+    "title": "Older Adults With Brain Lymphoma Had an 89% Response Rate on a Shortened Lenalidomide Schedule in Early Trial",
+    "description": "A small phase 1 trial found that 16 of 18 older adults with primary CNS lymphoma responded after a shortened lenalidomide schedule, but durability and survival remain unknown.",
+    "url": "https://www.medicaldaily.com/older-adults-brain-lymphoma-lenalidomide-trial-482591",
+    "urlToImage": "https://d.medicaldaily.com/en/full/490016/older-adults-brain-lymphoma-had-89-response-rate.jpg?w=1600&h=900&q=88&f=8dae35429cf3f1e5cb4e525e5c1dbebb",
+    "publishedAt": "2026-12-20T13:00:17Z",
+    "content": "Sixteen of 18 older adults with lymphoma of the brain responded to treatment after researchers shortened the lenalidomide portion of a combination regimen, a response rate of about 89%, according to … [+6816 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lifesciencesworld.com"
+      "name": "Thegatewaypundit.com"
     },
-    "author": "Ava Reynolds",
-    "title": "How many babies can a capybara have in a year?",
-    "description": "How Many Babies Can a Capybara Have in a Year? Exploring Capybara Reproductive Rates A female capybara is capable of producing multiple litters annually, meaning how many babies can a capybara have in a year varies, but typically ranges from eight to sixteen …",
-    "url": "https://www.lifesciencesworld.com/how-many-babies-can-a-capybara-have-in-a-year/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T08:46:28Z",
-    "content": "How Many Babies Can a Capybara Have in a Year? Exploring Capybara Reproductive Rates\r\nA female capybara is capable of producing multiple litters annually, meaning how many babies can a capybara have … [+6735 chars]"
+    "author": "Dr Simone Gold",
+    "title": "Ask Dr. Gold: Is Medication Really the Answer to Diabetes and OCD?",
+    "description": "From the GoldCare Health Desk What you read here reflects who we are, how we think, and how we practice medicine.\nThe post Ask Dr. Gold: Is Medication Really the Answer to Diabetes and OCD? appeared first on The Gateway Pundit.",
+    "url": "https://www.thegatewaypundit.com/2026/12/ask-dr-gold-is-medication-really-answer-diabetes/",
+    "urlToImage": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/askdg_meds-1200x630.jpeg",
+    "publishedAt": "2026-12-20T13:00:10Z",
+    "content": "GoldCare explores if medications are the answer to diabetes.\r\nFrom the GoldCare Health Desk\r\nWhat you read here reflects who we are, how we think, and how we practice medicine. GoldCare membership is… [+12248 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lifesciencesworld.com"
+      "name": "New York Post"
     },
-    "author": "Ava Reynolds",
-    "title": "What is the missing link between humans and apes?",
-    "description": "What Is The Missing Link Between Humans And Apes? Unraveling the Evolutionary Puzzle The “missing link” between humans and apes is not a single, definitive fossil, but rather a series of transitional forms representing a gradual evolutionary process; the ital…",
-    "url": "https://www.lifesciencesworld.com/what-is-the-missing-link-between-humans-and-apes/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T08:26:54Z",
-    "content": "What Is The Missing Link Between Humans And Apes? Unraveling the Evolutionary Puzzle\r\nThe “missing link” between humans and apes is not a single, definitive fossil, but rather a series of transitiona… [+9661 chars]"
+    "author": "Reda Wigle",
+    "title": "I’ve hypnotized A-listers and billionaires — this is what they all have in common",
+    "description": "Over the course of her 40-year career, hypnotherapist Marisa Peer has treated countless famous clients.",
+    "url": "https://nypost.com/2026/12/20/lifestyle/ive-hypnotized-a-listers-and-billionaires/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151799891.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-20T13:00:00Z",
+    "content": "A celebrated hypnotherapist reveals the most common request she’s fielded from actors and billionaires and how you can change your life with one simple hack.\r\nOver the course of her 40-year career, h… [+4436 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Allinahealth.org"
+      "name": "Whyevolutionistrue.com"
     },
     "author": null,
-    "title": "Molly Teigen, PA – Obesity Medicine | Schedule Appointment",
-    "description": "What is your approach to care or practice philosophy? My practice focuses on collaboration. I prioritize strong patient-provider partnerships and working as a multidisciplinary team to combine clinical expertise with the best available evidence to ensure safe…",
-    "url": "https://www.allinahealth.org/doctors/molly-teigen-7016441",
-    "urlToImage": "https://assets.allinahealth.org/asset/3612594c-d5a0-43dd-820b-898754a68b76/Web_Size_Social/Teigen_Molly_1265175392.jpg",
-    "publishedAt": "2026-12-19T08:23:15Z",
-    "content": "What is your approach to care or practice philosophy?\r\nMy practice focuses on collaboration. I prioritize strong patient-provider partnerships and working as a multidisciplinary team to combine clini… [+969 chars]"
+    "title": "Sunday: Hili dialogue with Szaron",
+    "description": "Welcome to the sabbath for goyische cats: Sunday, December 20, 2026. Be sure, if you have a cat and any holiday decorations, to send a photo for my Christmas cat post (the instructions are here). Less important, it’s National Sangraia Day, a drink that should…",
+    "url": "https://whyevolutionistrue.com/2026/12/20/sunday-hili-dialogue-with-szaron/",
+    "urlToImage": "https://whyevolutionistrue.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-11.50.13-AM.png",
+    "publishedAt": "2026-12-20T12:45:34Z",
+    "content": "Welcome to the sabbath for goyische cats: Sunday, December 20, 2026. Be sure, if you have a cat and any holiday decorations, to send a photo for my Christmas cat post (the instructions are here). Les… [+20019 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lifesciencesworld.com"
+      "name": "Medical Daily"
     },
-    "author": "Ava Reynolds",
-    "title": "What kind of dog fights lions in Africa?",
-    "description": "What Kind of Dog Fights Lions in Africa? The Truth Behind the Canine-Feline Face-Off While no single dog breed routinely “fights” lions in Africa, the Rhodesian Ridgeback, renowned for its courage and stamina, has historically been bred and used to bait and h…",
-    "url": "https://www.lifesciencesworld.com/what-kind-of-dog-fights-lions-in-africa/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T08:13:11Z",
-    "content": "While no single dog breed routinely “fights” lions in Africa, the Rhodesian Ridgeback, renowned for its courage and stamina, has historically been bred and used to bait and hold big game, including l… [+9253 chars]"
+    "author": "Cole Mercer",
+    "title": "Blood and Urine Tests Found Tumor DNA in About Half of 77 Men Newly Diagnosed With Prostate Cancer",
+    "description": "A small German study detected tumor DNA in blood or urine from about half of 77 men with newly diagnosed prostate cancer. Combined with PSMA PET scans, the findings may help assess relapse risk, but the research remains exploratory.",
+    "url": "https://www.medicaldaily.com/prostate-cancer-liquid-biopsy-psma-pet-tumor-dna-482590",
+    "urlToImage": "https://d.medicaldaily.com/en/full/490015/blood-urine-tests-found-tumor-dna.jpg?w=1600&h=900&q=88&f=5d4ed48166cb1713a97b8860820b8bfb",
+    "publishedAt": "2026-12-20T12:31:56Z",
+    "content": "Tumor DNA turned up in the blood or urine of about 51% of men with newly diagnosed prostate cancer, including some whose cancer had not visibly spread, researchers in Heidelberg, Germany, reported De… [+6171 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lifesciencesworld.com"
+      "name": "Abcnews.com"
     },
-    "author": "Ava Reynolds",
-    "title": "Can you put Neosporin on animal cuts?",
-    "description": "Can You Put Neosporin on Animal Cuts? A Vet’s Perspective Whether Neosporin is safe and effective for treating animal cuts is a complex issue. While seemingly helpful, its use should be approached with caution and ideally avoided in most cases due to potentia…",
-    "url": "https://www.lifesciencesworld.com/can-you-put-neosporin-on-animal-cuts/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T07:53:44Z",
-    "content": "Whether Neosporin is safe and effective for treating animal cuts is a complex issue. While seemingly helpful, its use should be approached with caution and ideally avoided in most cases due to potent… [+8477 chars]"
+    "author": "JEFF MCMURRAY Associated Press",
+    "title": "Paramedics use cars and drones to rush lifesaving blood to crash scenes",
+    "description": "From refrigerated response vehicles in Kansas to delivery drones in Florida, paramedics are finding faster ways to bring lifesaving blood to emergency scenes",
+    "url": "https://abcnews.com/US/wireStory/paramedics-cars-drones-rush-lifesaving-blood-crash-scenes-139071732",
+    "urlToImage": "https://i.abcnewsfe.com/a/eb6a7a3a-0727-4d30-9417-defbc11f8051/wirestory_e0524d52420149ddb462eb7ad3ac86a5_16x9.jpg?w=1600",
+    "publishedAt": "2026-12-20T12:15:12Z",
+    "content": "Wide awake but unable to move, Ronny Doll was rapidly losing blood after the bucket truck he was riding in between tree-trimming jobs veered off a Kansas highway, struck a sign and flipped over the r… [+5968 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "BleepingComputer"
+      "name": "Azukiazusa.dev"
+    },
+    "author": "azukiazusa",
+    "title": "2026 年に読んでよかった本",
+    "description": "22 books that left a lasting impression on me in 2026, from software engineering, design, and the human side of AI to gardens, fungi, Umwelt, cosmology, philosophy, novels, and manga that pushed me beyond my usual perspective.",
+    "url": "https://azukiazusa.dev/en/blog/books-i-liked-in-2026",
+    "urlToImage": "https://ogp.azukiazusa.dev/blog/ogp/en/books-i-liked-in-2026.png",
+    "publishedAt": "2026-12-20T12:06:34Z",
+    "content": "2026 was the year AI agents became a deep part of everyday software development. With the way we build software changing so much, I found myself relearning the fundamentals of software engineering qu… [+13658 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Medical Daily"
+    },
+    "author": "Joseph James",
+    "title": "Hawaii Lab Study Shows Asbestos-Linked Protein HMGB1 Switches On BAP1, Helping Mesothelioma Cells Grow and Invade",
+    "description": "University of Hawaii researchers found that HMGB1 activates BAP1 and helps mesothelioma cells grow and invade in laboratory models, but the discovery has not led to a human treatment.",
+    "url": "https://www.medicaldaily.com/university-hawaii-hmgb1-bap1-mesothelioma-study-482589",
+    "urlToImage": "https://d.medicaldaily.com/en/full/490014/hawaii-lab-study-shows-asbestos-linked-protein-hmgb1-switches-bap1.jpg?w=1600&h=900&q=88&f=4b3ab0b01830eb5e57c5faa24105af72",
+    "publishedAt": "2026-12-20T12:01:08Z",
+    "content": "A protein released after asbestos exposure acts as an \"on switch\" for the gene BAP1, pushing mesothelioma cells to grow, move, and invade nearby tissue in laboratory models, researchers at the Univer… [+6129 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "HuffPost"
+    },
+    "author": "Emily Laurence Sardinha",
+    "title": "Here’s What Happens To Your Body If You Drink Soda Every Day",
+    "description": "Find out how it affects health in the short-term and the long-term.",
+    "url": "https://www.huffpost.com/entry/what-happens-to-your-body-drinking-soda-every-day-g_l_6b219430e4b0a3b641ea9525",
+    "urlToImage": "https://img.huffingtonpost.com/asset/6568cbee2200004717cf0705.jpeg?cache=0mstAwS8Fz&ops=1778_1000",
+    "publishedAt": "2026-12-20T12:00:17Z",
+    "content": "America is a country of soda lovers. Half of the people in the U.S. (63% of youth and 49% of adults) drink soda every day. The crackle of the ice cubes as you pour it into a glass, the hiss of the fi… [+6814 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "ScienceAlert"
+    },
+    "author": "David Nield",
+    "title": "Scientists Just Discovered This Fish Is as Old as Montana, And Lives Well Over 100 Years",
+    "description": "\"It's just wild.\"ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+    "url": "https://www.sciencealert.com/scientists-just-discovered-this-fish-is-as-old-as-montana-and-lives-well-over-100-years",
+    "urlToImage": "https://www.sciencealert.com/images/2026/12/BlueSucker.jpg",
+    "publishedAt": "2026-12-20T12:00:00Z",
+    "content": "A lot can change in 100 years. Back in 1926, Scottish inventor John Logie Baird was demonstrating the very first television, Sir David Attenborough was born, and movies were still in their silent era… [+4234 chars]"
+  },
+  {
+    "source": {
+      "id": "the-verge",
+      "name": "The Verge"
+    },
+    "author": "Robert Hart",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rap…",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+    "publishedAt": "2026-12-20T11:59:15Z",
+    "content": "<ul><li></li><li></li><li></li></ul>\r\nOpenAIs claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.\r\nOpenAIs claimed Birch and Swinnerton-Dye… [+5234 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Nakedcapitalism.com"
+    },
+    "author": "Yves Smith",
+    "title": "Links 12/20/2026",
+    "description": "Our friendly daily links: China nixes Dune, Iran tanker kills, JD Vance booed, flu strain eliminated, Tel Aviv riots, India water crisis, El Nino wowsers, Japan rate hike, Kinshaha Ebloa risk, AI tutors fail, Nvidia fraud, Sahel forever war, Japan rate hike, …",
+    "url": "https://www.nakedcapitalism.com/2026/12/links-12-20-2026.html",
+    "urlToImage": "https://www.nakedcapitalism.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-2.19.25%E2%80%AFPM.png",
+    "publishedAt": "2026-12-20T11:58:01Z",
+    "content": "41 dead, 715 ill due to lung disease linked to stone countertop exposure: health officials Turnto10 (Kevin W)\r\n#COVID-19/Pandemics\r\nEbola Inches Toward a Megacity, and a Nightmare Scenario Looms New … [+13376 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Biztoc.com"
     },
     "author": null,
-    "title": "Why VPSA Oxygen Plants Are Ideal for Industrial Applications",
-    "description": "Why VPSA Oxygen Plants Are Ideal for Industrial Applications - posted in Introductions: Reliable oxygen availability is essential for industries such as steel manufacturing, glass production, chemical processing, paper manufacturing, and wastewater treatment.…",
-    "url": "https://www.bleepingcomputer.com/forums/t/820668/why-vpsa-oxygen-plants-are-ideal-for-industrial-applications/",
-    "urlToImage": "https://www.bleepingcomputer.com/forums/public/style_images/master/meta_image.png",
-    "publishedAt": "2026-12-19T07:50:24Z",
-    "content": "Reliable oxygen availability is essential for industries such as steel manufacturing, glass production, chemical processing, paper manufacturing, and wastewater treatment. Depending entirely on exter… [+2024 chars]"
+    "title": "Top Value Biotechs To Accumulate In 2027",
+    "description": "Introduction\n2027 is upon us, and the theme for this list is the deep value of biotechnology platforms outside of the US and China. A few years ago, I broke down my thoughts on the\nThis article was written by\nAnalyst’s Disclosure: I/we have no stock, option o…",
+    "url": "https://biztoc.com/x/9f12731dde41b7ab",
+    "urlToImage": "https://cdn.biztoc.com/9f12731dde41b7ab_s.webp",
+    "publishedAt": "2026-12-20T11:38:54Z",
+    "content": "Introduction2027 is upon us, and the theme for this list is the deep value of biotechnology platforms outside of the US and China. A few years ago, I broke down my thoughts on theThis article was wri… [+147 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Texarkana Gazette"
+      "name": "Dailymail.com"
     },
-    "author": "Erica Sloan",
-    "title": "Nine habits that health experts personally swear by | Texarkana Gazette",
-    "description": "We regularly interview experts conducting cutting-edge research and clinicians with years of experience in their fields to understand what can help us feel and be well. But some of the most useful advice we receive often comes from asking these experts a more…",
-    "url": "https://www.texarkanagazette.com/news/2026/dec/18/nine-habits-that-health-experts-personally-swear/",
-    "urlToImage": "https://wehco.media.clients.ellingtoncms.com/imports/adg/img/2026/12/18/214290493_small-dance-lessons_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
-    "publishedAt": "2026-12-19T07:42:20Z",
-    "content": "We regularly interview experts conducting cutting-edge research and clinicians with years of experience in their fields to understand what can help us feel and be well. But some of the most useful ad… [+8337 chars]"
+    "author": "Dr Max Pemberton",
+    "title": "MAX PEMBERTON: ADHD, autism... and the unfairness that makes my blood boil",
+    "description": "Last year a record one in 15 candidates sitting the University Clinical Aptitude Test were given extra time or rest breaks, most often for conditions such as ADHD and autism.",
+    "url": "https://www.dailymail.com/lifestyle/fitness-wellbeing/article-16383447/MAX-PEMBERTON-ADHD-autism-unfairness.html",
+    "urlToImage": "https://i.dailymail.com/1s/2026/12/20/11/113193791-0-image-a-11_1797766259657.jpg",
+    "publishedAt": "2026-12-20T11:38:16Z",
+    "content": "You might assume that every junior doctor was given exactly the same amount of time to take the exam that they need to pass to get into medical school.\r\nBut last year a record one in 15 candidates 2,… [+7547 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lifesciencesworld.com"
+      "name": "Yahoo Entertainment"
     },
-    "author": "Ava Reynolds",
-    "title": "Can a rabbit and chinchilla mate?",
-    "description": "Can Rabbits and Chinchillas Mate? Exploring Interspecies Reproduction The simple answer is a resounding no. Can a rabbit and chinchilla mate? Biologically, it is impossible for rabbits and chinchillas to produce offspring due to vast genetic differences and i…",
-    "url": "https://www.lifesciencesworld.com/can-a-rabbit-and-chinchilla-mate/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T07:42:13Z",
-    "content": "The simple answer is a resounding no. Can a rabbit and chinchilla mate? Biologically, it is impossible for rabbits and chinchillas to produce offspring due to vast genetic differences and incompatibl… [+7492 chars]"
+    "author": "Jaweed Kaleem",
+    "title": "The little-known lever the Trump admin is using to reshape law and medical schools",
+    "description": "President Trump delivers remarks during a news conference at the G20 Summit on Dec. 15 in Doral, Fla. (Anna Moneymaker/Getty Images)\r\nWhen the Trump administration cut off the American Bar Assn.’s federal recognition to accredit law schools this month, the sh…",
+    "url": "https://www.yahoo.com/news/politics/articles/college-accreditation-trumps-secret-weapon-110000881.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/7cf0eed03d477cd125860f58476476e96b522cd7384ef618a9b473ec9ed57300/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fla_times_articles_853%2Fc533a6aa944bf0369fc2d3e9ff5cc613.jpg_up.jpg",
+    "publishedAt": "2026-12-20T11:00:00Z",
+    "content": "When the Trump administration cut off the American Bar Assn.'s federal recognition to accredit law schools this month, the shock spread well beyond the legal field. Groups that certify the nation's m… [+9368 chars]"
   },
   {
     "source": {
       "id": null,
-      "name": "Lifesciencesworld.com"
+      "name": "Slate Magazine"
     },
-    "author": "Ava Reynolds",
-    "title": "Why does my hermit crab stay under the sand?",
-    "description": "Why Does My Hermit Crab Stay Under the Sand? Why does my hermit crab stay under the sand? Your hermit crab’s extended stay beneath the substrate is usually a sign that it’s either molting – shedding its exoskeleton to grow – or adjusting to a new environment;…",
-    "url": "https://www.lifesciencesworld.com/why-does-my-hermit-crab-stay-under-the-sand/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T07:26:29Z",
-    "content": "Why does my hermit crab stay under the sand? Your hermit crab’s extended stay beneath the substrate is usually a sign that it’s either molting shedding its exoskeleton to grow or adjusting to a new e… [+8199 chars]"
-  },
-  {
-    "source": {
-      "id": "the-times-of-india",
-      "name": "The Times of India"
-    },
-    "author": "Aryan Singh",
-    "title": "Russia warns of Nato war by 2030; sets six priorities, boosts nuclear and drone forces",
-    "description": "Russia has warned that Nato could be preparing for a war by 2030, as Moscow outlined an ambitious military expansion plan involving nuclear missiles,",
-    "url": "https://timesofindia.indiatimes.com/defence/international/russia-warns-of-nato-war-by-2030-sets-six-priorities-boosts-nuclear-and-drone-forces/articleshow/136871426.cms",
-    "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136871466/136871466.jpg",
-    "publishedAt": "2026-12-19T07:25:13Z",
-    "content": "Russia has warned that Nato could be preparing for a war by 2030, as Moscow outlined an ambitious military expansion plan involving nuclear missiles, hypersonic weapons, combat drones and artificial … [+3304 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Lifesciencesworld.com"
-    },
-    "author": "Ava Reynolds",
-    "title": "What special care do ferrets need?",
-    "description": "What Special Care Do Ferrets Need? Ferrets require specialized care beyond that of typical household pets, including a species-appropriate diet, spacious and enriching housing, regular veterinary checkups with a ferret-savvy vet, and careful attention to prev…",
-    "url": "https://www.lifesciencesworld.com/what-special-care-do-ferrets-need/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T07:11:15Z",
-    "content": "What Special Care Do Ferrets Need?\r\nFerrets require specialized care beyond that of typical household pets, including a species-appropriate diet, spacious and enriching housing, regular veterinary ch… [+8815 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Lifesciencesworld.com"
-    },
-    "author": "Ava Reynolds",
-    "title": "Do female sugar gliders have a pouch?",
-    "description": "Do Female Sugar Gliders Have a Pouch? The Definitive Guide Yes, female sugar gliders do have a pouch. This essential marsupial feature serves as a safe haven for their developing young, allowing them to nurse and grow after birth. Sugar Glider Pouches: An Int…",
-    "url": "https://www.lifesciencesworld.com/do-female-sugar-gliders-have-a-pouch/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T07:07:20Z",
-    "content": "Yes,female sugar glidersdohave a pouch. This essential marsupial feature serves as a safe haven for their developing young, allowing them to nurse and grow after birth.\r\nSugar Glider Pouches: An Intr… [+8635 chars]"
-  },
-  {
-    "source": {
-      "id": "medical-news-today",
-      "name": "Medical News Today"
-    },
-    "author": "Erika Watts",
-    "title": "You may not be eating enough fruit and whole grain, experts warn",
-    "description": "Millions of deaths globally are driven by poor diet, new research has found, particularly low fruit and whole grain consumption, and too much sodium.",
-    "url": "https://www.medicalnewstoday.com/articles/you-may-not-be-eating-enough-fruit-and-whole-grain-experts-warn",
-    "urlToImage": "https://media.post.rvohealth.io/wp-content/uploads/sites/3/2026/12/getty_2164935878_facebook_1200x630-1200x628.jpg",
-    "publishedAt": "2026-12-19T07:00:00Z",
-    "content": "<ul><li>Poor dietary habits may contribute to millions of deaths worldwide each year.</li><li>A new study identified low fruit intake, high sodium intake, and low whole grain intake as the leading di… [+5883 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Lifesciencesworld.com"
-    },
-    "author": "Ava Reynolds",
-    "title": "What animals feel fear?",
-    "description": "What Animals Feel Fear? Exploring the Depths of Animal Emotion Almost all animals, from insects to humans, experience fear, a fundamental emotion crucial for survival. This article delves into the science of fear in the animal kingdom, exploring how different…",
-    "url": "https://www.lifesciencesworld.com/what-animals-feel-fear/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-19T06:58:56Z",
-    "content": "Almost all animals, from insects to humans, experience fear, a fundamental emotion crucial for survival. This article delves into the science of fear in the animal kingdom, exploring how different sp… [+7559 chars]"
-  },
-  {
-    "source": {
-      "id": "al-jazeera-english",
-      "name": "Al Jazeera English"
-    },
-    "author": "Fatima Edam",
-    "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
-    "description": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
-    "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages",
-    "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_5218-1797595155.jpg?resize=1200%2C630",
-    "publishedAt": "2026-12-19T06:52:02Z",
-    "content": "Khartoum, Sudan Life is gradually returning to Sudans capital, Khartoum, as residents make their way back to homes they were forced to leave behind amid the countrys bloody civil war. But for many, r… [+6886 chars]"
+    "author": "Rebecca Onion",
+    "title": "Marvel’s Latest Villain Commits Mass Murder, but His Greatest Crime Is the One He Perpetuates Against Academia",
+    "description": "Doctor Doom’s greatest misdeed isn’t world annihilation. It’s credential fraud.",
+    "url": "https://slate.com/culture/2026/12/doomsday-doctor-doom-avengers-robert-downey-jr-doctorate.html",
+    "urlToImage": "https://compote.slate.com/images/adb37497-eaf4-45a5-91e8-e1675c530162.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1200",
+    "publishedAt": "2026-12-20T10:50:00Z",
+    "content": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.\r\nDoctor Doom, the Marvel villain portrayed by Robert Downey Jr. in this we… [+5433 chars]"
   }
 ]
