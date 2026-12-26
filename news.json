@@ -2,15 +2,249 @@
   {
     "source": {
       "id": null,
-      "name": "Unexplained-mysteries.com"
+      "name": "Scientific American"
     },
-    "author": "T.K. Randall",
-    "title": "The human womb may not be as dark as previously thought",
-    "description": "When you think of being in the womb, you imagine it as being quite dark - but just how dark is it really ? Few people will claim to have memories of b...",
-    "url": "https://www.unexplained-mysteries.com/news/400253/the-human-womb-may-not-be-as-dark-as-previously-thought",
-    "urlToImage": "https://www.unexplained-mysteries.com/images/news_large_retina/news-hq-pregnancy-2.jpg",
-    "publishedAt": "2026-12-24T12:41:45Z",
-    "content": "Science &amp; Technology\r\nBy T.K. RandallDecember 24, 2026Image: AI-generated (Midjourney)When you think of being in the womb, you imagine it as being quite dark - but just how dark is it really ?\r\nF… [+1240 chars]"
+    "author": "Phil Plait",
+    "title": "The Roman Space Telescope’s Orion Nebula image is a gift that keeps on giving",
+    "description": "Just in time for the holidays, NASA’s Roman observatory has delivered a new image of this iconic star-formation factory that’s worth exploring—and celebrating",
+    "url": "https://www.scientificamerican.com/article/the-roman-space-telescopes-orion-nebula-image-is-a-gift-that-keeps-on-giving/",
+    "urlToImage": "https://static.scientificamerican.com/dam/asset/08104e55-d54c-467c-b637-831ba9fad08e/roman-orion-opener.png?m=1798040441.744&w=1200",
+    "publishedAt": "2026-12-25T11:45:00Z",
+    "content": "On a late December night, Orion is hard to miss. Composed of some of the brightest stars in the sky, the constellation is easily recognizable, especially with bright Rigel and Betelgeuse at its corne… [+7248 chars]"
+  },
+  {
+    "source": {
+      "id": "fox-news",
+      "name": "Fox News"
+    },
+    "author": "James Cirrone",
+    "title": "Pope urges world to 'wake up' amid humanitarian crises and tech advances in Christmas address",
+    "description": "Pope Leo XIV used his annual Urbi et Orbi Christmas address from St. Peter’s Basilica to call for a renewed awakening of conscience amid rapid technological advancements and global instability.",
+    "url": "https://www.foxnews.com/faith-values/pope-urges-world-wake-up-amid-humanitarian-crises-tech-advances-christmas-address",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/pope-christmas-2026.jpg",
+    "publishedAt": "2026-12-25T11:43:40Z",
+    "content": "In his annual Christmas address Friday, Pope Leo XIV urged the world to hold onto its humanity amid rapid technological changes and ongoing global crises.\r\nPointing to the birth of Jesus and the idea… [+2635 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Hurriyet Daily News"
+    },
+    "author": null,
+    "title": "Trump says weighing whether Cuba military action necessary",
+    "description": "U.S. President Donald Trump has said he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, while insisting the communist-led island cannot have any offensive weapons that threaten the United States.",
+    "url": "https://www.hurriyetdailynews.com/trump-says-weighing-whether-cuba-military-action-necessary-231008",
+    "urlToImage": "https://image.hurimg.com/i/hurriyet/75/650x400/6b2e567f972beacfe6f4f665.jpg",
+    "publishedAt": "2026-12-25T11:42:53Z",
+    "content": "WASHINGTON, DC\r\nPeople walk by a sculpture of a raised fist painted in the colors of the Cuban flag by Cuban-born artist Julio Cesar in the Little Havana neighborhood in Miami, Florida, on December 2… [+3967 chars]"
+  },
+  {
+    "source": {
+      "id": "fortune",
+      "name": "Fortune"
+    },
+    "author": "Preston Fore",
+    "title": "Despite making over $200,000 a year, many NFL referees still hold full-time jobs as attorneys, aerospace engineers, and college professors",
+    "description": "Gen Z may be juggling multiple jobs out of financial necessity, but they’re not alone. Many of the NFL’s 121 referees hold second jobs—just for fun.",
+    "url": "https://fortune.com/article/nfl-referees-six-figure-salaries-side-gig-but-work-full-time-jobs-as-lawyer-engineer-professor/",
+    "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/10/GettyImages-2230161095.jpg",
+    "publishedAt": "2026-12-25T11:32:20Z",
+    "content": "From August to January, NFL officials travel weekly across the countryand sometimes abroadto oversee some of the worlds most-watched sporting events. But when the final whistle blows, another job is … [+4964 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Ewtnnews.com"
+    },
+    "author": "Victoria Cardiel",
+    "title": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’",
+    "description": "In his Christmas message to the world, the pope highlighted the suffering of children in Ukraine, Gaza, and Sudan and called for a renewed awakening of conscience.",
+    "url": "https://www.ewtnnews.com/vatican/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
+    "urlToImage": "https://cdn.ewtn.com/v1/ewtn-news/en/childGaza_pqsbli?f=auto",
+    "publishedAt": "2026-12-25T11:25:33Z",
+    "content": "Pope Leo XIV on Christmas Day condemned the grave violations of international humanitarian law committed in armed conflicts, drawing particular attention to the suffering of children in Ukraine, Gaza… [+5410 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Yahoo Entertainment"
+    },
+    "author": null,
+    "title": "解開300年謎團！ 科學家首度證實「它」也能孕育天然珍珠",
+    "description": "[Newtalk新聞] 自古以來，人們普遍將珍珠視為貝類、海螺等軟體動物的產物，並廣泛用於製作首飾。然而，近期有科學家發現，擁有古老演化歷史的「鸚鵡螺」也具備孕育珍珠的能力。這項研究不僅首度以科學證據確認現生頭足類動物能形成天然珍珠，也解開了長達 300 多年的謎團。 科學期刊《當代生物學》（Current Biology）本月 21 日刊登一份最新研究成果，確認首顆經科學鑑定證實由頭足類動物鸚鵡螺所形成的天然珍珠。研究指出，該顆珍珠由一名顧客送交瑞士寶石研究所（Swiss Gemmological Instit…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f446e8fa-1091-4af1-8018-f4cc892898d7",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T11:17:26Z",
+    "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]"
+  },
+  {
+    "source": {
+      "id": "usa-today",
+      "name": "USA Today"
+    },
+    "author": "Stephen Borelli",
+    "title": "How much do I sleep in? How athletes can sensibly manage holiday rest",
+    "description": "How can young athletes effectively replenish themselves with sleep over winter break? USA TODAY drew from experts' insight. Hint: Don't be like McVay.",
+    "url": "https://www.usatoday.com/story/sports/nfl/2026/12/25/sean-mcvay-sleep-young-athletes-winter-break-circadian-naps/93365125007/",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/d1d96ebb8aafbec6ff1bb64010e330e03735eb50187159e558129b72c7cb46be/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F419c531e105f66b335e0f702ed565475.jpg",
+    "publishedAt": "2026-12-25T11:03:12Z",
+    "content": "The NFL's Rams and 49ers conducted, at least unofficially, what one sleep expert called a \"real-world experiment\" for a September game in Australia.\r\nThe 49ers arrived in Melbourne at least a week in… [+7677 chars]"
+  },
+  {
+    "source": {
+      "id": "cbc-news",
+      "name": "CBC News"
+    },
+    "author": "Collin Gallant",
+    "title": "Teacher's gift to students warms hearts and heads",
+    "description": "An elementary school teacher in Medicine Hat, Alta., asked her Grade 2 students to draw a tuque when it first snowed this fall, then two months later presented each with a homemade cap to match the picture.",
+    "url": "https://www.cbc.ca/news/canada/calgary/medicine-hat-teacher-tuques-for-students-9.7473722",
+    "urlToImage": "https://i.cbc.ca/ais/f856a202-302a-4b32-a26d-f117414ab843,1798061407919/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C144%2C1200%2C675%29%3B",
+    "publishedAt": "2026-12-25T11:00:00Z",
+    "content": "Rainbows, bumble bees, even the colours of the local hockey team.\r\nTuques all topped off with a pom-pom like a ribbon and bow on top of a special gift from a Medicine Hat school teacher to each of he… [+2733 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Scientific American"
+    },
+    "author": "Claire Maldarelli",
+    "title": "A tiny solar panel in the eye can restore sight after vision loss",
+    "description": "The PRIMA implant is approved for use in Europe and could soon be available in the U.S.",
+    "url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+    "urlToImage": "https://static.scientificamerican.com/dam/asset/ce8d5d28-7c75-4cb5-a643-64ebd1dc2e61/PRIMA-implant.png?m=1797875114.45&w=1200",
+    "publishedAt": "2026-12-25T11:00:00Z",
+    "content": "Macular degeneration is pernicious. For people with the condition, looking directly at something can make it disappear. A face becomes difficult to recognize, words on a page become impossible to rea… [+3333 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Antaranews.com"
+    },
+    "author": "PR Wire",
+    "title": "Patronus Biotech Announces First Participant Dosed with Novel Multi-Stage Vaccines",
+    "description": "Patronus Biotech, a biotechnology company that develops next-generation vaccines to address unmet global needs, today announced that the first participants ...",
+    "url": "https://en.antaranews.com/news/451451/patronus-biotech-announces-first-participant-dosed-with-novel-multi-stage-vaccines",
+    "urlToImage": "https://cdn.antaranews.com/cache/1200x800/2026/12/25/PATR.jpg",
+    "publishedAt": "2026-12-25T10:13:50Z",
+    "content": "Patronus Biotech's novel multi-stage malaria vaccine candidates targeting Plasmodium falciparum and Plasmodium vivax, built on the proprietary U-VLP® platform, enter clinical testing for the first ti… [+2987 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Medical Daily"
+    },
+    "author": "Cole Mercer",
+    "title": "AdvancedMD Restores Patient Charts and E-Prescribing After Cyberattack, but Some Lab Results May Still Be Missing",
+    "description": "AdvancedMD restored limited chart access and electronic prescribing after shutting down its platform following unauthorized activity, but some lab results and other services may remain delayed or missing.",
+    "url": "https://www.medicaldaily.com/advancedmd-cyberattack-patient-records-prescriptions-restored-482810",
+    "urlToImage": "https://d.medicaldaily.com/en/full/490231/doctor-unable-access-electronic-patient-records.jpg?w=1600&h=900&q=88&f=a05c7689d24d68fd0cf107601a730509",
+    "publishedAt": "2026-12-25T10:00:12Z",
+    "content": "Doctors' offices that lost access to patient charts and electronic prescribing for more than five days are getting both back, but not everything works yet. AdvancedMD, a software company used by more… [+5428 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Niners Nation"
+    },
+    "author": "Yinon Raviv",
+    "title": "Golden Nuggets: Merry Christmas y’all (and especially to the Packers)",
+    "description": "Your daily San Francisco 49ers news for Friday, December 25th, 2026",
+    "url": "https://www.ninersnation.com/san-francisco-49ers-news/167742/49ers-news-kansas-city-chiefs-christmas-day-mike-evans-achilles",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/3ce7175e2027bfe3fa5b92a29e63298a640653845a8fdf3c94d7b72755206c19/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fadaf651d5e5c0b78e2e032e7c98376b7.jpg",
+    "publishedAt": "2026-12-25T10:00:00Z",
+    "content": "For 49ers WR Mike Evans' Achilles, rest only goes so far: 'He'll be better but he won't be right' (paywall)\"He'll be better,\" said Jung, who works at Cedars-Sinai Orthopaedics and Sports Medicine in … [+2105 chars]"
+  },
+  {
+    "source": {
+      "id": "the-irish-times",
+      "name": "The Irish Times"
+    },
+    "author": "Pjotr Sauer",
+    "title": "Increase in brown bear attacks as many Russian hunters fight in Ukraine",
+    "description": "Country’s rown bear population has more than doubled since collapse of  Soviet Union, reaching more than 300,000",
+    "url": "https://www.irishtimes.com/world/europe/2026/12/25/increase-in-brown-bear-attacks-as-many-russian-hunters-fight-in-ukraine/",
+    "urlToImage": "https://www.irishtimes.com/resizer/v2/GUE2RQM5A3CHA5U3P6ESTSE2HI.jpg?auth=2209b83196dfd062451765ab11b9c6f0be66c7c0015c534ffbfc14f706a59cac&smart=true&width=1600&height=900",
+    "publishedAt": "2026-12-25T09:16:57Z",
+    "content": "Volunteer patrols roam the streets at night, drones scan the surrounding terrain for signs of the enemy and people have been warned against venturing out after dark.\r\nBut the threat to this Siberian … [+4134 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Boredpanda.com"
+    },
+    "author": "Denis Krotovas",
+    "title": "58 Painfully Honest And Relatable Posts From People Who Are Laughing Through Their Pain (New Pics)",
+    "description": "A good comedian can make almost anything funny. But can the same be said about mental health struggles? That’s one of the struggles in life that’s hardly funny, yet research shows that people who struggle with conditions like depression, anxiety, and other ps…",
+    "url": "https://www.boredpanda.com/relatable-dark-memes-mental-health-jokes/",
+    "urlToImage": "https://static.boredpanda.com/blog/wp-content/uploads/2026/11/relatable-dark-memes-mental-health-jokes-coverimage.jpg",
+    "publishedAt": "2026-12-25T09:00:59Z",
+    "content": "That’s how communities like r/2meirl4meirl appear: a subreddit dedicated to sharing memes and jokes about mental health issues and generally just a place for self-deprecating humor. Laughing at your … [+207 chars]"
+  },
+  {
+    "source": {
+      "id": "cbc-news",
+      "name": "CBC News"
+    },
+    "author": "Anand Ram",
+    "title": "Using drones to grab whale snot is a new frontier in animal ecology",
+    "description": "A new study shows how flying drones through whale 'blow' can reveal genetic information without posing a risk to the animals.",
+    "url": "https://www.cbc.ca/news/science/drones-whale-blow-health-dna-9.7457838",
+    "urlToImage": "https://i.cbc.ca/ais/444792d6-68a7-424a-890c-de57ff5a155e,1797013056074/full/max/0/default.jpg?im=Crop%2Crect%3D%281437%2C607%2C3219%2C1810%29%3B",
+    "publishedAt": "2026-12-25T09:00:00Z",
+    "content": "She admits she's far from a gamer, but it takes patience and dexterity for Èadin O'Mahony to pilot a drone while tracking a moving target. \r\nEspecially when she's waiting for that target to blow. \r\nO… [+7714 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "ScienceAlert"
+    },
+    "author": "Fiona MacDonald",
+    "title": "Subtle Body Change as You Age Linked to a 42% Higher Risk of Dementia",
+    "description": "Body composition matters.ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+    "url": "https://www.sciencealert.com/subtle-body-change-as-you-age-linked-to-a-42-higher-risk-of-dementia",
+    "urlToImage": "https://www.sciencealert.com/images/2026/12/OldAgeStrength-1200x675.png",
+    "publishedAt": "2026-12-25T09:00:00Z",
+    "content": "We all know we should stay active and healthy as we age to stay sharper for longer. \r\nBut if you needed another reason to hit the gym, a massive new review has found a striking correlation between bo… [+3994 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Thecoolist.com"
+    },
+    "author": "TheCoolist Team",
+    "title": "Goodbye to the pedestal sink: what more and more bathrooms are installing instead",
+    "description": "You know the morning shuffle at your bathroom sink: a toothbrush balanced on the rim, hand soap beside the faucet, and your makeup bag perched on the toilet lid. If you’re planning a remodel, that familiar pedestal may be the first thing you reconsider, even …",
+    "url": "https://www.thecoolist.com/goodbye-to-the-pedestal-sink-what-more-and-more-bathrooms-are-installing-instead-h2r4-q1/",
+    "urlToImage": "https://cdn.thecoolist.com/wp-content/uploads/2026/12/goodbye-to-the-pedestal-sink-what-more-and-more-bathrooms-are-installing-instead.jpg",
+    "publishedAt": "2026-12-25T08:58:00Z",
+    "content": "You know the morning shuffle at your bathroom sink: a toothbrush balanced on the rim, hand soap beside the faucet, and your makeup bag perched on the toilet lid. If youre planning a remodel, that fam… [+3187 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Science Daily"
+    },
+    "author": null,
+    "title": "Ozempic may become less effective every time you stop and restart it",
+    "description": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent t…",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/ozempic-semaglutide-injection-pens.webp",
+    "publishedAt": "2026-12-25T08:56:25Z",
+    "content": "Taking popular GLP-1 weight-loss medications such as Ozempic and Wegovy inconsistently could make them substantially less effective over time, according to a new preclinical study led by researchers … [+4085 chars]"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "Ibtimes.com.au"
+    },
+    "author": "Mike Claire",
+    "title": "What Stores Are Open on Christmas Day 2026? Walgreens, CVS Open as Banks, Post Offices and Big Retailers Close",
+    "description": "Most US retailers, banks, post offices and supermarkets are closed on Christmas Day, but selected pharmacies, convenience stores, restaurants and travel stops remain open with location-specific hours.",
+    "url": "https://www.ibtimes.com.au/whats-open-closed-us-christmas-day-1881829",
+    "urlToImage": "https://d.ibtimes.com.au/en/full/206255/cvs.jpg?w=1600&h=900&q=88&f=b7fed9067a440c9cc31e930c45aa7da6",
+    "publishedAt": "2026-12-25T08:49:43Z",
+    "content": "Shoppers who forgot batteries, wrapping paper or a last-minute gift have few places to go on Christmas Day. Most big U.S. retailers, grocery chains, banks and post offices are closed Friday, while ph… [+8510 chars]"
   },
   {
     "source": {
@@ -18,219 +252,11 @@
       "name": "Pypi.org"
     },
     "author": null,
-    "title": "genice3 3.2.0",
-    "description": "Generate ice-rule-compliant ice and clathrate hydrate structures for molecular simulation. This is the current GenIce.",
-    "url": "https://pypi.org/project/genice3/3.2.0/",
+    "title": "sci-form-rs 3.5.0",
+    "description": "High-performance 3D molecular conformer generation — Python bindings",
+    "url": "https://pypi.org/project/sci-form-rs/3.5.0/",
     "urlToImage": null,
-    "publishedAt": "2026-12-24T12:35:23Z",
+    "publishedAt": "2026-12-25T08:04:39Z",
     "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Pypi.org"
-    },
-    "author": null,
-    "title": "banelib 2.1.0rc59",
-    "description": "Python bindings for BaneLib molecular structures, input generation, quantum-chemistry output parsing and wavefunction analysis",
-    "url": "https://pypi.org/project/banelib/2.1.0rc59/",
-    "urlToImage": null,
-    "publishedAt": "2026-12-24T12:33:36Z",
-    "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
-  },
-  {
-    "source": {
-      "id": "bbc-news",
-      "name": "BBC News"
-    },
-    "author": "Imran Rahman-Jones",
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-    "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/da41/live/7948c190-ff94-11f1-857b-116d6e26972c.jpg",
-    "publishedAt": "2026-12-24T12:32:00Z",
-    "content": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled. \r\nThe tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to pro… [+2681 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "World Health Organization"
-    },
-    "author": null,
-    "title": "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus",
-    "description": "<p>On 23 December 2026, WHO convened its Technical Advisory Group on Virus Evolution (TAG-VE) to review the latest scientific evidence following the recent detection of three laboratory-confirmed human cases of Middle East respiratory syndrome (MERS), caused …",
-    "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
-    "urlToImage": "https://cdn.who.int/media/images/default-source/headquarters/teams/external-relations-governance-(ext)/department-of-communications-(dco)/digital-social-visual-(dsv)/who-logo-at-headquarters.jpg?sfvrsn=34ba81d2_10",
-    "publishedAt": "2026-12-24T12:30:40Z",
-    "content": "On 23 December 2026, WHO convened its Technical Advisory Group on Virus Evolution (TAG-VE) to review the latest scientific evidence following the recent detection of three laboratory-confirmed human … [+9677 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Page Six"
-    },
-    "author": "Riley Cardoza",
-    "title": "Trisha Paytas shows off 80-pound weight loss from GLP-1 in before-and-after videos: ‘Too easy’",
-    "description": "The three-time mom, who went public with her GLP-1 use earlier this year, clapped back at haters criticizing her slimdown.",
-    "url": "https://pagesix.com/2026/12/24/celebrity-news/trisha-paytas-shows-off-80-pound-weight-loss-from-glp-1-in-before-and-after-videos/",
-    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/paytas-67.jpg?quality=75&strip=all&w=1200",
-    "publishedAt": "2026-12-24T12:19:22Z",
-    "content": "Trisha Paytas put her 80-pound weight loss on display in a new video, six months after going public with her GLP-1 use.\r\nThe YouTuber dubbed her slimdown “too easy” in a TikTok caption Wednesday, con… [+3026 chars]"
-  },
-  {
-    "source": {
-      "id": "the-times-of-india",
-      "name": "The Times of India"
-    },
-    "author": "TOI Education",
-    "title": "KCET 2027: KEA announces CET exam dates; registration begins January 10",
-    "description": "KEA says KCET 2027 will run April 16 and 17, with applications opening January 10. Applications close February 10, while eligible candidates will sit the Kannada examination on April 15. KEA schedules Physics and Chemistry on April 16, then Mathematics and Bi…",
-    "url": "https://timesofindia.indiatimes.com/education/news/kcet-2027-kea-announces-cet-exam-dates-registration-begins-january-10/articleshow/137014859.cms",
-    "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137015031/137015031.jpg",
-    "publishedAt": "2026-12-24T12:09:48Z",
-    "content": "The Karnataka Examinations Authority (KEA) has announced the examination schedule for the Karnataka Common Entrance Test (KCET) 2027. According to the examination calendar, the entrance test will be … [+2320 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Www.gov.uk"
-    },
-    "author": "Ministry of Defence",
-    "title": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
-    "description": "Defence sites will be better protected from hostile drones as restricted airspace is introduced over 155 new sites across the UK today.",
-    "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
-    "urlToImage": "https://assets.publishing.service.gov.uk/media/63495d46d3bf7f618eda94d2/s960_ministry-of-defence-building.jpg",
-    "publishedAt": "2026-12-24T12:04:49Z",
-    "content": "Defence sites will be better protected from hostile drones as restricted airspace is introduced over 155 new sites across the UK today. \r\n\n\nThe new ‘anti-drone zones’ taking effect today (24 December… [+5898 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Wonkette.com"
-    },
-    "author": "Rebecca Schoenkopf",
-    "title": "Everything That’s Not Nailed Down! Tabs, Thurs., Dec. 24, 2026",
-    "description": "Morning news roundup!",
-    "url": "https://www.wonkette.com/p/everything-thats-not-nailed-down",
-    "urlToImage": "https://substackcdn.com/image/fetch/$s_!Aheh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7451949d-7bac-431c-b3df-b7d38c5aa769_320x307.gif",
-    "publishedAt": "2026-12-24T12:01:57Z",
-    "content": "Achtung baby, here is your holiday weekend schedule and such! We will have very light posting today\r\n, ending with a holiday cocktail on an early lid!\r\n Tomorrow, on Christmas,\r\n we will put up somet… [+3762 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "HuffPost"
-    },
-    "author": "Nandini Maharaj",
-    "title": "Gastro Doctors Are Exposing The Holiday Habits That Give You Heartburn And Stomach Issues And ... Yikes",
-    "description": "‘Tis the season for heartburn, reflux, gas and more.",
-    "url": "https://www.huffpost.com/entry/holiday-habits-that-make-heartburn-worse-according-to-gastroenterologists_l_6b198a0ae4b0d91340b07505",
-    "urlToImage": "https://img.huffingtonpost.com/asset/6b22d677180000f820d9b5d9.jpeg?cache=JW7qVGqqTn&ops=1778_1000",
-    "publishedAt": "2026-12-24T12:00:17Z",
-    "content": "We hardly notice gravity until something happens, like when stomach acid flows back up into our throat. That burning sensation is what we call heartburn or acid reflux but even though we use these te… [+8078 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "The Atlantic"
-    },
-    "author": "Benjamin Cannon",
-    "title": "The 18 Best Podcasts of 2026",
-    "description": "Masterful storytelling, no camera required",
-    "url": "https://www.theatlantic.com/culture/2026/12/the-best-podcasts-of-2026-onlyfantasy-paper-trail/689461/?utm_source=feed",
-    "urlToImage": null,
-    "publishedAt": "2026-12-24T12:00:00Z",
-    "content": "Editor’s Note: Find all of The Atlantic’s “Best of 2026” coverage here. Podcasting now exists in two forms: as purely audio and, more and more, as video too. But although many of the most popular ser… [+14780 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Free Press Journal"
-    },
-    "author": "Tejas Koli",
-    "title": "Baanganga Gold & Vardaan Biotech Get SEBI Green Signal, Two More IPOs Set To Hit Dalal Street",
-    "description": "SEBI clears IPO plans of Baanganga Gold and Vardaan Biotech, paving the way for fresh fundraising to support working capital, business expansion and infrastructure development plans.",
-    "url": "https://www.freepressjournal.in/business/baanganga-gold-vardaan-biotech-get-sebi-green-signal-two-more-ipos-set-to-hit-dalal-street",
-    "urlToImage": "https://media.assettype.com/freepressjournal/2026-12-24/m45hfbt0/IPO1200x675.jpg",
-    "publishedAt": "2026-12-24T11:53:06Z",
-    "content": "Mumbai: Baanganga Gold & Diamond (I) Ltd and Vardaan Biotech have received approval from the Securities and Exchange Board of India (SEBI) to launch their initial public offerings (IPOs), adding to t… [+2331 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Vectorwire.ai"
-    },
-    "author": "The AI Desk Vector Wire",
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "description": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "urlToImage": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e",
-    "publishedAt": "2026-12-24T11:33:09Z",
-    "content": "Theres a whole new area that, you know, Nvidias gonna be a frontier AI model company, Huang said on the No Priors podcast, alongside investor Gavin Baker. Were frontier not just in language, were fro… [+4300 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Moneycontrol"
-    },
-    "author": "Moneycontrol News",
-    "title": "Sarvam bags Rs 250 crore from RDI fund, energy projects sweep allocation in second cohort",
-    "description": "Axonwise, the parent entity of Sarvam AI, among the first startups selected under the IndiaAI Mission’s foundational AI program, has been approved Rs 250 crore, among the highest allocations.",
-    "url": "https://www.moneycontrol.com/news/business/startup/sarvam-bags-rs-250-crore-from-rdi-fund-energy-projects-sweep-allocation-in-second-cohort-14111001.html",
-    "urlToImage": "https://images.moneycontrol.com/static-mcnews/2026/12/20261224090126_jhdfgjhdjvhf.jpg?impolicy=website&width=1600&height=900",
-    "publishedAt": "2026-12-24T11:31:11Z",
-    "content": "50+ Live Trades a month \r\nLive Trades 50+ calls/month \r\nAI startup Sarvam is among 23 projects selected in the second cohort under the Research, Development and Innovation (RDI) Fund. The Technology … [+2346 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Www.gov.uk"
-    },
-    "author": "Foreign, Commonwealth & Development Office",
-    "title": "Mental health support for British nationals in Mauritius",
-    "description": "Information about support for British nationals experiencing mental health difficulties in Mauritius.",
-    "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-mauritius",
-    "urlToImage": "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
-    "publishedAt": "2026-12-24T11:12:09Z",
-    "content": "Read guidance on mental health abroad for broader advice on mental health issues while travelling or living abroad.\r\nWhat to do in an emergency\r\nIn an emergency or for urgent medical attention call 9… [+5225 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Medical Daily"
-    },
-    "author": "Ella Wynn",
-    "title": "Common Heart Risk Calculator Missed About Half the Danger for Breast Cancer Survivors in Study of 12,000 Women",
-    "description": "An NIH-led study found the PREVENT calculator underestimated 10-year cardiovascular risk in breast cancer survivors, especially those treated with anthracyclines or trastuzumab.",
-    "url": "https://www.medicaldaily.com/breast-cancer-survivors-heart-risk-calculator-study-482811",
-    "urlToImage": "https://d.medicaldaily.com/en/full/490232/cardiac-ultrasound-examination.jpg?w=1600&h=900&q=88&f=cbb1e9d7d598fb3d1d55749fa3b346a0",
-    "publishedAt": "2026-12-24T11:05:12Z",
-    "content": "A widely used heart disease calculator predicted that 8.3% of a large group of breast cancer survivors would develop cardiovascular disease within 10 years. The actual rate was 16.4%, nearly twice as… [+5051 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Medical Daily"
-    },
-    "author": "Adam Wells",
-    "title": "Clopidogrel Lot Recalled After Tablets Failed a Dissolving Test, but Heart Patients Should Not Stop Pills Suddenly",
-    "description": "Ascend Laboratories recalled one lot of generic clopidogrel 75 mg after tablets failed a dissolution test. Patients should contact their pharmacy and avoid stopping treatment without medical advice.",
-    "url": "https://www.medicaldaily.com/clopidogrel-recall-ascend-lot-26140124-482796",
-    "urlToImage": "https://d.medicaldaily.com/en/full/490216/pharmacist-checking-prescription-medication.jpg?w=1600&h=900&q=88&f=6ebbfe994492fe001001fc1814a7cda9",
-    "publishedAt": "2026-12-24T11:04:49Z",
-    "content": "One lot of clopidogrel, a pill that helps prevent heart attacks and strokes, has been recalled because the tablets did not dissolve the way they should. The recalled product is a 500-tablet bottle of… [+4770 chars]"
-  },
-  {
-    "source": {
-      "id": null,
-      "name": "Mediatakeout.com"
-    },
-    "author": "Lyndon Abioye",
-    "title": "Meek Mill SLAMS Claims His Career Troubles Are PAYBACK for Exposing Quentin Miller",
-    "description": "Meek Mill has responded to accusations that he is getting a taste of his own medicine after his feud with Drake left songwriter Quentin Miller’s career in tatters. On Wednesday, Meek dismissed claims on X that his recent professional struggles were payback fo…",
-    "url": "https://mediatakeout.com/meek-mill-slams-claims-his-career-troubles-are-payback-for-exposing-quentin-miller/",
-    "urlToImage": "https://mediatakeout.com/wp-content/uploads/2024/02/GettyImages-1946894625.jpg",
-    "publishedAt": "2026-12-24T11:02:00Z",
-    "content": "Meek Mill has responded to accusations that he is getting a taste of his own medicine after his feud with Drake left songwriter Quentin Miller's career in tatters.\n\n\n\nOn Wednesday, Meek dismissed cla… [+1930 chars]"
   }
 ]
